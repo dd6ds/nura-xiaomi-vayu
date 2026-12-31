@@ -11,8 +11,7 @@ on:
       ui:
         description: "User interface"
         type: choice
-        options: [phosh, plasma-mobile, gnome-mobile, sxmo-de-sway, console]
-        default: phosh
+        options: [phosh, plasma-mobile, plasma-desktop, gnome-mobile, sxmo-de-sway, console]
       channel:
         description: "Nura channel (edge = rolling, vXX.YY = release)"
         type: choice
